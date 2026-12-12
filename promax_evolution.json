@@ -13138,5 +13138,25 @@
     "maxLoss": 2,
     "tier": "excellent",
     "createdAt": 1794939763965
+  },
+  {
+    "id": "lab_mxkmayne_7169m",
+    "expr": "((头(特头)*平3)*(段(B平4)-abs(平3)))+0",
+    "dim": "sum",
+    "rate": 0.9741127348643006,
+    "recent": 1,
+    "maxLoss": 2,
+    "tier": "excellent",
+    "createdAt": 1797092213738
+  },
+  {
+    "id": "lab_mxkmayne_pe2au",
+    "expr": "(头(特合)*B特尾)+0",
+    "dim": "sum",
+    "rate": 0.9624217118997912,
+    "recent": 0.9666666666666667,
+    "maxLoss": 2,
+    "tier": "excellent",
+    "createdAt": 1797092213738
   }
 ]
