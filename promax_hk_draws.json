@@ -1,10 +1,42 @@
 {
   "version": 1,
   "lottery": "hk",
-  "updated_at": "2026-12-10T13:36:36Z",
-  "count": 814,
-  "latest": 2026130,
+  "updated_at": "2026-12-12T13:36:44Z",
+  "count": 815,
+  "latest": 2026131,
   "draws": [
+    {
+      "period": 2026131,
+      "balls": [
+        47,
+        4,
+        39,
+        18,
+        13,
+        36
+      ],
+      "special": 11,
+      "colors": [
+        "B",
+        "B",
+        "G",
+        "R",
+        "R",
+        "B",
+        "G"
+      ],
+      "zodiacs": [
+        "猴",
+        "兔",
+        "龙",
+        "牛",
+        "马",
+        "羊",
+        "猴"
+      ],
+      "date": "2026-12-10",
+      "date_estimated": true
+    },
     {
       "period": 2026130,
       "balls": [
