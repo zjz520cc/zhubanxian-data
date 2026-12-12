@@ -13158,5 +13158,3995 @@
     "maxLoss": 2,
     "tier": "excellent",
     "createdAt": 1797092213738
+  },
+  {
+    "id": "lab_mxkmc2x1_j5gor",
+    "expr": "(((abs(平4)+尾(B特尾))+(头(C特尾)-段(平2)))*(头(特尾)*头(C平4)))+0",
+    "dim": "sum",
+    "rate": 0.9741019214703425,
+    "recent": 1,
+    "maxLoss": 2,
+    "tier": "excellent",
+    "createdAt": 1797092265925
+  },
+  {
+    "id": "lab_mxkmb1nb_bhjb2",
+    "expr": "((特码%C平6)-(特头*B平3))+8",
+    "dim": "sum",
+    "rate": 0.9385964912280702,
+    "recent": 1,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217623
+  },
+  {
+    "id": "lab_mxkmb1nc_14l0r",
+    "expr": "((尾(特尾)-合(平3))*(头(特头)*段(B平2)))+2",
+    "dim": "sum",
+    "rate": 0.9373695198329853,
+    "recent": 0.9,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_v04me",
+    "expr": "((C平4-特头)*(平2*特码))+0",
+    "dim": "sum",
+    "rate": 0.9369256474519633,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_x3t4y",
+    "expr": "((尾(B平2)-头(B平1))*(特尾%合(平1)))+0",
+    "dim": "sum",
+    "rate": 0.936116910229645,
+    "recent": 0.9666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_ehcj6",
+    "expr": "(合(平2)+合(特头))+4",
+    "dim": "sum",
+    "rate": 0.9340567612687813,
+    "recent": 0.9333333333333333,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_6z2bw",
+    "expr": "(平1%C特合)+2",
+    "dim": "sum",
+    "rate": 0.9335839598997494,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_9elc5",
+    "expr": "((特头*abs(B特尾))%(特头+合(C平6)))+0",
+    "dim": "sum",
+    "rate": 0.9335839598997494,
+    "recent": 1,
+    "maxLoss": 4,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_f0bd9",
+    "expr": "(特合-头(特码))+6",
+    "dim": "sum",
+    "rate": 0.9332220367278798,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_847s7",
+    "expr": "(波(B平4)-合(特合))+1",
+    "dim": "sum",
+    "rate": 0.932776617954071,
+    "recent": 0.9,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_zaq6n",
+    "expr": "((头(特头)-头(平2))-(肖(特码)%C平5))+2",
+    "dim": "zodiac",
+    "rate": 0.9327485380116959,
+    "recent": 0.9666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_c8n1u",
+    "expr": "(波(平1)-平5)+9",
+    "dim": "sum",
+    "rate": 0.9323873121869783,
+    "recent": 0.9,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_ce0e2",
+    "expr": "(B特码*abs(C特合))+0",
+    "dim": "sum",
+    "rate": 0.9323308270676691,
+    "recent": 0.9,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_bgox6",
+    "expr": "(合(平3)*B特头)+0",
+    "dim": "sum",
+    "rate": 0.9319415448851774,
+    "recent": 0.9333333333333333,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_nmtoq",
+    "expr": "((合(特合)-平6)-((波(B平3)+B平5)-(头(B特尾)%B平6)))+1",
+    "dim": "zodiac",
+    "rate": 0.9319415448851774,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_k643s",
+    "expr": "(((头(平6)-abs(平4))-(C平5-abs(特尾)))+((特码+特头)-(特尾-平5)))+7",
+    "dim": "sum",
+    "rate": 0.9319131161236425,
+    "recent": 1,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_sxnmm",
+    "expr": "((平4-平5)%(平1*肖(特码)))+8",
+    "dim": "sum",
+    "rate": 0.9311352253756261,
+    "recent": 0.9333333333333333,
+    "maxLoss": 5,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_9exm6",
+    "expr": "(波(特码)+特尾)+5",
+    "dim": "sum",
+    "rate": 0.9307178631051753,
+    "recent": 0.9666666666666667,
+    "maxLoss": 4,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_d7ymn",
+    "expr": "((B平4-平1)-(B平3*平6))+0",
+    "dim": "sum",
+    "rate": 0.9306889352818372,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_e0n3h",
+    "expr": "((波(平4)+肖(平3))%(B特码-尾(特头)))+9",
+    "dim": "sum",
+    "rate": 0.9303017424564386,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_bak39",
+    "expr": "(平2+平6)+7",
+    "dim": "zodiac",
+    "rate": 0.9303005008347245,
+    "recent": 0.9333333333333333,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_sz4dm",
+    "expr": "((B特尾%特码)-(合(特尾)+abs(平6)))+7",
+    "dim": "sum",
+    "rate": 0.9302713987473904,
+    "recent": 0.8666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_7h9vb",
+    "expr": "(((平2%B特码)%(合(平6)-特合))*((特尾-平3)-(abs(特头)+段(B平5))))+1",
+    "dim": "zodiac",
+    "rate": 0.9295900178253119,
+    "recent": 0.9666666666666667,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_ojipf",
+    "expr": "((平3+平5)-(合(平5)+头(B特尾)))+1",
+    "dim": "zodiac",
+    "rate": 0.9294363256784969,
+    "recent": 0.8333333333333334,
+    "maxLoss": 4,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_ywi81",
+    "expr": "(平2-合(特头))+6",
+    "dim": "sum",
+    "rate": 0.9290484140233722,
+    "recent": 0.9333333333333333,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_hbww1",
+    "expr": "((abs(平5)-头(特合))*(合(平4)*abs(特头)))+0",
+    "dim": "zodiac",
+    "rate": 0.9286310517529215,
+    "recent": 0.8666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_qtsz1",
+    "expr": "(abs(B特码)+abs(平3))+2",
+    "dim": "sum",
+    "rate": 0.9286012526096034,
+    "recent": 0.8333333333333334,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_h7xjv",
+    "expr": "((特头+B平2)+(段(特码)+特合))+9",
+    "dim": "sum",
+    "rate": 0.9286012526096034,
+    "recent": 0.9666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_85qt3",
+    "expr": "((平4-合(特尾))+(合(平5)*特码))+5",
+    "dim": "sum",
+    "rate": 0.9282136894824707,
+    "recent": 1,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_8z3ea",
+    "expr": "((abs(B特头)*段(平3))*(头(平6)%abs(特合)))+8",
+    "dim": "zodiac",
+    "rate": 0.9281837160751566,
+    "recent": 0.9333333333333333,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_h60p1",
+    "expr": "(((特合%特尾)+(B特尾+平4))*(B平4+平1))+1",
+    "dim": "sum",
+    "rate": 0.9279197080291971,
+    "recent": 0.9,
+    "maxLoss": 4,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_a3ra7",
+    "expr": "((段(平4)+abs(平6))*(特合*特码))+5",
+    "dim": "sum",
+    "rate": 0.92779632721202,
+    "recent": 0.9666666666666667,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_0b3s6",
+    "expr": "(平4%段(平1))+1",
+    "dim": "sum",
+    "rate": 0.92779632721202,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_86zo6",
+    "expr": "(B平5+平4)+3",
+    "dim": "sum",
+    "rate": 0.9277661795407098,
+    "recent": 0.9,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_xy26e",
+    "expr": "((段(平4)%B平1)-(特合*平3))+7",
+    "dim": "zodiac",
+    "rate": 0.9277661795407098,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_rnq5i",
+    "expr": "(平4-合(特头))+0",
+    "dim": "sum",
+    "rate": 0.9273789649415692,
+    "recent": 0.9333333333333333,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_fazs6",
+    "expr": "((尾(特尾)+段(B平3))+(平5+B特合))+2",
+    "dim": "sum",
+    "rate": 0.9273486430062631,
+    "recent": 1,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_os10a",
+    "expr": "(平2*B平1)+3",
+    "dim": "sum",
+    "rate": 0.9273486430062631,
+    "recent": 0.8666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_k87nm",
+    "expr": "(C特合%肖(C平5))+9",
+    "dim": "sum",
+    "rate": 0.9273182957393483,
+    "recent": 0.8666666666666667,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_zqogp",
+    "expr": "(((C特合%肖(平6))-(头(B平1)+合(B特尾)))+((波(平2)+C平6)*(尾(特码)%段(平6))))+8",
+    "dim": "zodiac",
+    "rate": 0.9273182957393483,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_jwltg",
+    "expr": "(((平4*B特合)+(特合+平6))*((段(C特码)+头(B平2))%(C平1-头(平6))))+9",
+    "dim": "sum",
+    "rate": 0.9270042194092827,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_pnofl",
+    "expr": "(((B平4-波(平5))*(头(B特尾)-肖(平3)))*((B平3*尾(平4))+(平6*abs(特头))))+1",
+    "dim": "sum",
+    "rate": 0.9269311064718163,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_3ssl4",
+    "expr": "((B平6-合(C平3))%(平1*肖(平6)))+0",
+    "dim": "sum",
+    "rate": 0.9269005847953217,
+    "recent": 0.9333333333333333,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_jvcil",
+    "expr": "((肖(平5)%平2)%((abs(特码)+头(C平2))+(波(C平6)*头(特尾))))+8",
+    "dim": "sum",
+    "rate": 0.9269005847953217,
+    "recent": 0.9666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_eszbg",
+    "expr": "(((平2-C平1)+(段(B平6)-特码))-((头(特尾)-平3)+(平4+特码)))+7",
+    "dim": "sum",
+    "rate": 0.9269005847953217,
+    "recent": 0.9,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_yqpxj",
+    "expr": "((C平2*平5)+(平3%尾(特合)))+4",
+    "dim": "sum",
+    "rate": 0.9267734553775744,
+    "recent": 0.9,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_iexdb",
+    "expr": "((平2%B特码)-(合(特头)-平3))+4",
+    "dim": "zodiac",
+    "rate": 0.9265135699373696,
+    "recent": 0.9666666666666667,
+    "maxLoss": 4,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_y1cyx",
+    "expr": "(((尾(C特合)-特码)+(头(特尾)+B特合))+((肖(平1)+头(C特合))*(平5%B平2)))+1",
+    "dim": "sum",
+    "rate": 0.9264828738512949,
+    "recent": 0.9333333333333333,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_vmscm",
+    "expr": "(平4+特尾)+4",
+    "dim": "sum",
+    "rate": 0.926126878130217,
+    "recent": 0.9666666666666667,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_015qv",
+    "expr": "(合(平6)+平3)+8",
+    "dim": "sum",
+    "rate": 0.926126878130217,
+    "recent": 0.9333333333333333,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_z0u2i",
+    "expr": "((平3-尾(平5))*(特码+合(特头)))+7",
+    "dim": "sum",
+    "rate": 0.926126878130217,
+    "recent": 0.9666666666666667,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_c2z5m",
+    "expr": "(平3%特码)+3",
+    "dim": "zodiac",
+    "rate": 0.926126878130217,
+    "recent": 0.8333333333333334,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_yavyo",
+    "expr": "(平1+肖(平6))+2",
+    "dim": "zodiac",
+    "rate": 0.926126878130217,
+    "recent": 0.9666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_ofnk4",
+    "expr": "((平1*B平6)+(段(平2)*头(平6)))+0",
+    "dim": "sum",
+    "rate": 0.9260960334029228,
+    "recent": 0.9,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_s1xs0",
+    "expr": "(头(B特头)+平5)+3",
+    "dim": "zodiac",
+    "rate": 0.9260960334029228,
+    "recent": 0.9333333333333333,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_mnyna",
+    "expr": "(平4+C特合)+1",
+    "dim": "sum",
+    "rate": 0.9260651629072681,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_qq8k3",
+    "expr": "((波(平4)-特尾)-(B平2-C平1))+6",
+    "dim": "sum",
+    "rate": 0.9260651629072681,
+    "recent": 0.9,
+    "maxLoss": 4,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_qoqji",
+    "expr": "((特头+abs(平6))*(合(特合)-头(平6)))+9",
+    "dim": "sum",
+    "rate": 0.9257095158597662,
+    "recent": 0.9333333333333333,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_leqo7",
+    "expr": "(头(平5)+肖(平3))+6",
+    "dim": "sum",
+    "rate": 0.9257095158597662,
+    "recent": 0.9,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_ncllm",
+    "expr": "(平3%合(平6))+1",
+    "dim": "zodiac",
+    "rate": 0.9257095158597662,
+    "recent": 0.9,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_209e1",
+    "expr": "((合(平6)+特合)*(合(特头)+平4))+4",
+    "dim": "sum",
+    "rate": 0.9257095158597662,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_xhih8",
+    "expr": "(尾(平1)+合(平2))+9",
+    "dim": "sum",
+    "rate": 0.9257095158597662,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_x3e4n",
+    "expr": "((段(B平2)%平4)*(平2%特码))+2",
+    "dim": "sum",
+    "rate": 0.925678496868476,
+    "recent": 0.9333333333333333,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_hchbj",
+    "expr": "((B平4-特头)+(平5*特合))+2",
+    "dim": "zodiac",
+    "rate": 0.925678496868476,
+    "recent": 0.9666666666666667,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_pfkag",
+    "expr": "(((平1%平6)+(头(平6)%B平3))*((尾(特头)*abs(平1))-(段(平6)-特头)))+2",
+    "dim": "sum",
+    "rate": 0.925678496868476,
+    "recent": 1,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_3vwh1",
+    "expr": "(((平4-合(C特合))-(头(平6)%肖(B平5)))%((特码+波(平6))+(B平5+C平4)))+1",
+    "dim": "sum",
+    "rate": 0.9256474519632414,
+    "recent": 0.8666666666666667,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_o2mh8",
+    "expr": "((平5+特码)+(波(平4)+平6))+9",
+    "dim": "zodiac",
+    "rate": 0.9252921535893155,
+    "recent": 0.8333333333333334,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_vxiqc",
+    "expr": "(特码-平3)+9",
+    "dim": "sum",
+    "rate": 0.9252921535893155,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_l5hmp",
+    "expr": "(合(平5)-特尾)+8",
+    "dim": "zodiac",
+    "rate": 0.9252921535893155,
+    "recent": 0.8666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_kozsc",
+    "expr": "(特头-B平6)+4",
+    "dim": "zodiac",
+    "rate": 0.9252609603340293,
+    "recent": 0.9,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_2amdd",
+    "expr": "((平1%B平3)-(特合-平3))+0",
+    "dim": "zodiac",
+    "rate": 0.9252609603340293,
+    "recent": 0.7666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_gxonk",
+    "expr": "((C特码%abs(平1))+(波(平1)+B平2))+7",
+    "dim": "zodiac",
+    "rate": 0.9252297410192147,
+    "recent": 0.9,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_f9vke",
+    "expr": "((C平5*波(平1))+(特码-段(平6)))+9",
+    "dim": "sum",
+    "rate": 0.9252297410192147,
+    "recent": 0.8666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_bi5n5",
+    "expr": "(((平5+特码)%(平3+尾(特码)))*((尾(平6)+B平3)*(尾(特头)+合(C特合))))+1",
+    "dim": "zodiac",
+    "rate": 0.9252297410192147,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_2rn7w",
+    "expr": "((平1-abs(特尾))+(头(平2)+波(平3)))+9",
+    "dim": "zodiac",
+    "rate": 0.9248747913188647,
+    "recent": 0.9666666666666667,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_nklde",
+    "expr": "(特头*平6)+9",
+    "dim": "zodiac",
+    "rate": 0.9248747913188647,
+    "recent": 0.9,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_sg0wi",
+    "expr": "(((B平4-平5)%(合(平3)+肖(平2)))*(肖(B平2)-B特码))+8",
+    "dim": "zodiac",
+    "rate": 0.9248434237995825,
+    "recent": 0.9,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_1yfkp",
+    "expr": "((肖(B特码)%B平2)-(头(平5)%特合))+9",
+    "dim": "zodiac",
+    "rate": 0.9248434237995825,
+    "recent": 0.8666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_hzoza",
+    "expr": "(((平1+特合)*(C平3+波(平5)))+(abs(特头)*平6))+2",
+    "dim": "sum",
+    "rate": 0.924812030075188,
+    "recent": 0.9666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_lx5b9",
+    "expr": "(((C平5*平4)-(合(平5)+C特合))*(合(B特尾)*C平3))+9",
+    "dim": "sum",
+    "rate": 0.924812030075188,
+    "recent": 0.9,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_6i247",
+    "expr": "(((B平1*平4)+(abs(平3)-平1))%((特尾+平3)+(B特合%特尾)))+9",
+    "dim": "sum",
+    "rate": 0.9247262773722628,
+    "recent": 0.9666666666666667,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_bkpjt",
+    "expr": "(((C平4*肖(C平5))-(尾(平3)+合(特码)))%((段(B平5)-特合)+(平6*C平3)))+6",
+    "dim": "sum",
+    "rate": 0.9246861924686193,
+    "recent": 1,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_xmlyi",
+    "expr": "(((头(B特头)%C特码)+(头(C特合)+特码))+((头(平6)-平1)%(平6-abs(特头))))+8",
+    "dim": "sum",
+    "rate": 0.9245202558635395,
+    "recent": 0.9666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_323yl",
+    "expr": "(((B特尾+尾(平2))-(头(C特头)%肖(C平3)))-(平2*abs(平6)))+3",
+    "dim": "sum",
+    "rate": 0.9243943191311612,
+    "recent": 0.9,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_7rzkk",
+    "expr": "(((段(C平1)-特尾)%(合(特头)+肖(平3)))+(abs(平4)%C平2))+0",
+    "dim": "zodiac",
+    "rate": 0.9243943191311612,
+    "recent": 1,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_aaptn",
+    "expr": "(B特合+C平1)+3",
+    "dim": "sum",
+    "rate": 0.9239766081871345,
+    "recent": 0.9,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_l1i43",
+    "expr": "(((B特合+平6)+(平1*合(特合)))*((C平5*平4)-(合(B平2)*平3)))+4",
+    "dim": "sum",
+    "rate": 0.9239766081871345,
+    "recent": 0.9,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_6lryd",
+    "expr": "(((合(B平3)%合(特尾))-(肖(平6)%C平5))+((B平2+B特头)*(C特码-平2)))+4",
+    "dim": "sum",
+    "rate": 0.923779096303058,
+    "recent": 0.9,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_mkv23",
+    "expr": "(((B平2*特尾)+(C平1%尾(C特尾)))+((平4-平5)%(C平5+尾(特头))))+7",
+    "dim": "sum",
+    "rate": 0.923779096303058,
+    "recent": 0.9,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_gga40",
+    "expr": "(特尾*特码)+8",
+    "dim": "sum",
+    "rate": 0.9236227045075125,
+    "recent": 1,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_bdkry",
+    "expr": "((平6*平3)+(平4%特码))+8",
+    "dim": "zodiac",
+    "rate": 0.9236227045075125,
+    "recent": 0.9,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_vry6s",
+    "expr": "((头(平5)%平1)*(平3%肖(平4)))+0",
+    "dim": "zodiac",
+    "rate": 0.9236227045075125,
+    "recent": 0.9666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_gba3i",
+    "expr": "(((平6%B特合)*(尾(B特合)-尾(特头)))-((特尾%平3)*(abs(平4)*abs(平1))))+8",
+    "dim": "sum",
+    "rate": 0.9235908141962421,
+    "recent": 0.9666666666666667,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_d37o6",
+    "expr": "((平4+尾(C特合))-(平3*平6))+5",
+    "dim": "zodiac",
+    "rate": 0.9235588972431078,
+    "recent": 0.9,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_1lwlb",
+    "expr": "((abs(B特码)-C特合)+(段(B平2)+尾(C特头)))+2",
+    "dim": "zodiac",
+    "rate": 0.9235588972431078,
+    "recent": 0.9333333333333333,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_olw3d",
+    "expr": "((合(特头)+B平4)+(C特头*特码))+0",
+    "dim": "sum",
+    "rate": 0.9235588972431078,
+    "recent": 0.9666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_3xrdq",
+    "expr": "(平2-C平4)+6",
+    "dim": "sum",
+    "rate": 0.9235588972431078,
+    "recent": 0.9666666666666667,
+    "maxLoss": 4,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_kt0un",
+    "expr": "(头(平4)+合(特尾))+2",
+    "dim": "zodiac",
+    "rate": 0.9232053422370617,
+    "recent": 0.9666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_4yu7i",
+    "expr": "((特码+平4)%(平3+abs(平4)))+3",
+    "dim": "sum",
+    "rate": 0.9232053422370617,
+    "recent": 0.9333333333333333,
+    "maxLoss": 4,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_dqlq0",
+    "expr": "((合(B平5)-特码)+(B特头+尾(平5)))+6",
+    "dim": "sum",
+    "rate": 0.9231732776617954,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_rfz92",
+    "expr": "(肖(C平6)*合(特合))+2",
+    "dim": "zodiac",
+    "rate": 0.923141186299081,
+    "recent": 0.9333333333333333,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_nmonr",
+    "expr": "(((肖(平6)-头(特尾))*(特合-头(特尾)))-((肖(C特码)*B平5)+(尾(平3)-波(平6))))+1",
+    "dim": "zodiac",
+    "rate": 0.923141186299081,
+    "recent": 0.9666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_b3ko1",
+    "expr": "((平5*B特尾)%(尾(C特尾)*平3))+4",
+    "dim": "sum",
+    "rate": 0.9228662711090826,
+    "recent": 0.8333333333333334,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_6lv73",
+    "expr": "(波(平1)-平5)+8",
+    "dim": "sum",
+    "rate": 0.922787979966611,
+    "recent": 0.9666666666666667,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_uk1cl",
+    "expr": "(头(平2)*肖(平3))+1",
+    "dim": "zodiac",
+    "rate": 0.922787979966611,
+    "recent": 0.8666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_q95k4",
+    "expr": "((平3-平2)-(段(平4)*特尾))+0",
+    "dim": "zodiac",
+    "rate": 0.922787979966611,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_sjjn5",
+    "expr": "(((尾(特合)+平5)*(平4-合(特头)))*((平5%肖(特码))+(平2%平4)))+0",
+    "dim": "sum",
+    "rate": 0.922787979966611,
+    "recent": 0.9333333333333333,
+    "maxLoss": 4,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_scj8v",
+    "expr": "(((头(B特尾)%肖(平3))+(B平5-B平1))+((合(B特合)%合(平6))%(合(平1)+段(特码))))+9",
+    "dim": "sum",
+    "rate": 0.9227557411273486,
+    "recent": 0.9,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_qohht",
+    "expr": "((波(平1)*abs(特头))+((特合-肖(B平6))*(平6%平1)))+3",
+    "dim": "zodiac",
+    "rate": 0.9227557411273486,
+    "recent": 0.9333333333333333,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_ckwc9",
+    "expr": "(尾(C特合)+B平2)+1",
+    "dim": "sum",
+    "rate": 0.9227234753550543,
+    "recent": 0.9333333333333333,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_dop7r",
+    "expr": "(((abs(特头)+C平5)-(平5%尾(C特合)))-((abs(特头)%肖(C平3))%(abs(特码)*特合)))+9",
+    "dim": "zodiac",
+    "rate": 0.922654462242563,
+    "recent": 0.8666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_qwxtw",
+    "expr": "((平2-B平3)*((合(特头)*平2)*(平3-合(特合))))+6",
+    "dim": "sum",
+    "rate": 0.9223382045929018,
+    "recent": 0.8666666666666667,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_zn6sn",
+    "expr": "(((特尾+肖(平5))-(abs(B平2)+abs(平6)))-(特码+B特合))+0",
+    "dim": "sum",
+    "rate": 0.9223382045929018,
+    "recent": 1,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_bns46",
+    "expr": "((特头*肖(平5))-(C平3*特码))+0",
+    "dim": "sum",
+    "rate": 0.9223057644110275,
+    "recent": 0.7666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_8fbeu",
+    "expr": "(((头(平5)+平3)-(头(特尾)+平5))*((平2%尾(B特尾))-(肖(平2)-特码)))+1",
+    "dim": "zodiac",
+    "rate": 0.9219890510948905,
+    "recent": 0.9666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_yn3z3",
+    "expr": "(((平5+B平6)+(合(平4)%特尾))-((B特码%abs(C平5))-(平2*平6)))+5",
+    "dim": "zodiac",
+    "rate": 0.9219534459151073,
+    "recent": 0.8666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_9xcol",
+    "expr": "((特码+特头)-(特头%段(平2)))+8",
+    "dim": "sum",
+    "rate": 0.9219532554257095,
+    "recent": 0.9333333333333333,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_vzjz9",
+    "expr": "((头(特尾)%B平4)-(特码+abs(B特头)))+2",
+    "dim": "sum",
+    "rate": 0.9219206680584551,
+    "recent": 0.9,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_eb9jp",
+    "expr": "(B平5*平1)+3",
+    "dim": "zodiac",
+    "rate": 0.9219206680584551,
+    "recent": 0.9,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_ibp5n",
+    "expr": "(((B特合%B平4)+(abs(特头)+C平5))+((特码%平5)-(合(特尾)*合(平6))))+2",
+    "dim": "sum",
+    "rate": 0.9218880534670009,
+    "recent": 0.9333333333333333,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_g193e",
+    "expr": "(C平1%平4)+9",
+    "dim": "zodiac",
+    "rate": 0.9218880534670009,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_5lc1x",
+    "expr": "(((特尾+特合)+(C特码-尾(C特合)))*(段(平1)%C平6))+3",
+    "dim": "sum",
+    "rate": 0.9218880534670009,
+    "recent": 0.9666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_1xs0o",
+    "expr": "(((abs(平2)+段(平3))*(abs(C平2)-肖(平6)))*((尾(特码)+C平6)%(特尾-平3)))+4",
+    "dim": "sum",
+    "rate": 0.9218683651804671,
+    "recent": 0.9,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_fv2cr",
+    "expr": "(平6+平4)+5",
+    "dim": "sum",
+    "rate": 0.9215358931552587,
+    "recent": 0.9333333333333333,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_s7khy",
+    "expr": "((肖(平3)+波(B平1))*(B平6-头(平2)))+4",
+    "dim": "sum",
+    "rate": 0.9215031315240083,
+    "recent": 0.9666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_fjvcw",
+    "expr": "(((B平4-平3)-(头(特合)-平3))%((合(平2)*合(平3))%(特合*B平4)))+6",
+    "dim": "zodiac",
+    "rate": 0.921165381319623,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_9jozy",
+    "expr": "(头(特尾)+平3)+5",
+    "dim": "zodiac",
+    "rate": 0.921118530884808,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_6pqtd",
+    "expr": "(((合(特码)+特头)+(特合%平2))*(特尾*平1))+8",
+    "dim": "sum",
+    "rate": 0.921118530884808,
+    "recent": 0.8666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_s5urz",
+    "expr": "(特头*尾(平6))+3",
+    "dim": "zodiac",
+    "rate": 0.921118530884808,
+    "recent": 0.9,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_on3jr",
+    "expr": "((尾(B特头)-平3)*(平4-段(平5)))+1",
+    "dim": "sum",
+    "rate": 0.9210855949895616,
+    "recent": 1,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_w7msx",
+    "expr": "((平5+平3)*(B平3+abs(B平6)))+5",
+    "dim": "zodiac",
+    "rate": 0.9210855949895616,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_fapva",
+    "expr": "((B平6-平5)*(平3+平4))+4",
+    "dim": "sum",
+    "rate": 0.9210855949895616,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_bmo0h",
+    "expr": "((平5*特码)*(特尾-合(C平4)))+5",
+    "dim": "sum",
+    "rate": 0.9210526315789473,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_bwd4d",
+    "expr": "((平4%特尾)+(肖(C平3)*特尾))+6",
+    "dim": "zodiac",
+    "rate": 0.9210406207211319,
+    "recent": 0.9,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_2lxmc",
+    "expr": "((合(特码)*合(特尾))*(特码*尾(平6)))+2",
+    "dim": "sum",
+    "rate": 0.9207011686143572,
+    "recent": 0.9666666666666667,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_wfoz7",
+    "expr": "((B特合+段(平2))-(特尾+尾(平5)))+2",
+    "dim": "zodiac",
+    "rate": 0.9206680584551148,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_e7d80",
+    "expr": "(((平5%abs(特尾))*(段(特码)*abs(平3)))*((平1*头(平6))+(平1+平5)))+8",
+    "dim": "zodiac",
+    "rate": 0.920656634746922,
+    "recent": 0.9333333333333333,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_s3c59",
+    "expr": "(((C平3+平5)+(合(平1)*abs(特头)))-((头(C平4)-特码)*(段(B平3)*头(C平2))))+1",
+    "dim": "zodiac",
+    "rate": 0.9206349206349206,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_ujb8f",
+    "expr": "(((特码-尾(特合))-(特码%段(C平3)))%(平5+合(特尾)))+4",
+    "dim": "sum",
+    "rate": 0.9206349206349206,
+    "recent": 0.9,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_to0j5",
+    "expr": "((abs(特码)*abs(C特合))*(特头-平5))+0",
+    "dim": "sum",
+    "rate": 0.9206349206349206,
+    "recent": 1,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_yfctq",
+    "expr": "((尾(C特头)-C平4)+(abs(平2)+平4))+4",
+    "dim": "sum",
+    "rate": 0.9206349206349206,
+    "recent": 0.8333333333333334,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_89t0e",
+    "expr": "(平3*abs(平6))+0",
+    "dim": "zodiac",
+    "rate": 0.9202838063439065,
+    "recent": 1,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_yykyz",
+    "expr": "(平1+特合)+8",
+    "dim": "sum",
+    "rate": 0.9202838063439065,
+    "recent": 0.9,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_8d83n",
+    "expr": "(abs(平2)*平1)+5",
+    "dim": "zodiac",
+    "rate": 0.9202838063439065,
+    "recent": 0.9,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_uu1z6",
+    "expr": "(abs(B平3)-平2)+0",
+    "dim": "zodiac",
+    "rate": 0.920250521920668,
+    "recent": 0.9666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_3a4a2",
+    "expr": "(abs(特头)%肖(B平2))+2",
+    "dim": "zodiac",
+    "rate": 0.920250521920668,
+    "recent": 0.8333333333333334,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_ct952",
+    "expr": "(((肖(C平1)%段(C平2))%(特头+特码))-((平1+C特码)*(abs(平2)+波(C平6))))+4",
+    "dim": "sum",
+    "rate": 0.9202172096908939,
+    "recent": 1,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_agftw",
+    "expr": "(平1*合(平6))+6",
+    "dim": "sum",
+    "rate": 0.9198664440734557,
+    "recent": 0.9333333333333333,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_8skl3",
+    "expr": "(平2*特头)+6",
+    "dim": "sum",
+    "rate": 0.9198664440734557,
+    "recent": 0.9,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_5oiac",
+    "expr": "((特尾*尾(特合))-(特码%abs(平3)))+1",
+    "dim": "zodiac",
+    "rate": 0.9198664440734557,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_qb7bo",
+    "expr": "((abs(特码)-B平1)+(abs(平5)%平3))+7",
+    "dim": "zodiac",
+    "rate": 0.9198329853862213,
+    "recent": 0.9666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_f2b9g",
+    "expr": "((平2+abs(B特码))-(肖(平1)+段(平2)))+1",
+    "dim": "zodiac",
+    "rate": 0.9198329853862213,
+    "recent": 0.9,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_2x2xj",
+    "expr": "(((尾(特合)%平6)%(特头+段(特码)))+((平4*肖(平1))*(波(平4)+段(B平6))))+5",
+    "dim": "sum",
+    "rate": 0.9198329853862213,
+    "recent": 0.9666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_c41ye",
+    "expr": "(平1*B特头)+9",
+    "dim": "sum",
+    "rate": 0.9198329853862213,
+    "recent": 0.9666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_g5w6z",
+    "expr": "((尾(平4)%段(平6))*(B平4+尾(特合)))+8",
+    "dim": "sum",
+    "rate": 0.9198329853862213,
+    "recent": 0.9666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_4kxpd",
+    "expr": "(合(特尾)%B特合)+0",
+    "dim": "zodiac",
+    "rate": 0.9198329853862213,
+    "recent": 0.9333333333333333,
+    "maxLoss": 4,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_lgj7f",
+    "expr": "(((平3-平5)-(C平4%特合))+((abs(特尾)%平4)-(肖(平4)*C平1)))+8",
+    "dim": "zodiac",
+    "rate": 0.9197994987468672,
+    "recent": 0.9,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_c7f48",
+    "expr": "(特合-波(C平5))+8",
+    "dim": "zodiac",
+    "rate": 0.9197994987468672,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_rb58p",
+    "expr": "(((C平1+B特合)-(平5*特尾))-((特合+段(平4))+(C平3-平6)))+7",
+    "dim": "sum",
+    "rate": 0.9197994987468672,
+    "recent": 0.8666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_v1s40",
+    "expr": "(B特码*C特合)+4",
+    "dim": "sum",
+    "rate": 0.9197994987468672,
+    "recent": 0.9333333333333333,
+    "maxLoss": 4,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_52fbd",
+    "expr": "((尾(平5)*abs(特头))+(C平5*平1))+9",
+    "dim": "sum",
+    "rate": 0.9193817878028404,
+    "recent": 0.9,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_vwmgi",
+    "expr": "(头(平1)*abs(C特合))+7",
+    "dim": "sum",
+    "rate": 0.9193817878028404,
+    "recent": 0.9333333333333333,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_w922g",
+    "expr": "((B平4-特码)-(特尾+C平3))+7",
+    "dim": "sum",
+    "rate": 0.9193817878028404,
+    "recent": 0.9,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_5dao1",
+    "expr": "((特合+特尾)*(合(特合)%尾(平2)))+6",
+    "dim": "zodiac",
+    "rate": 0.9190045248868778,
+    "recent": 0.8333333333333334,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_wryta",
+    "expr": "(平2-B平5)+7",
+    "dim": "zodiac",
+    "rate": 0.9189979123173277,
+    "recent": 0.8666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_ch6fw",
+    "expr": "((B平3-B特头)*(平2%abs(平6)))+4",
+    "dim": "sum",
+    "rate": 0.9189979123173277,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_xveam",
+    "expr": "(((abs(特尾)+肖(B平6))+(头(平6)%特码))+((头(C特合)%平3)*(段(B平2)+C特码)))+1",
+    "dim": "sum",
+    "rate": 0.9189640768588136,
+    "recent": 0.9666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_812zo",
+    "expr": "(特尾*C平3)+0",
+    "dim": "zodiac",
+    "rate": 0.9189640768588136,
+    "recent": 0.9,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_qg471",
+    "expr": "(((平1+特头)*(尾(B平3)-合(C特合)))+((合(平6)-肖(C平1))*(合(特码)-abs(B平1))))+6",
+    "dim": "zodiac",
+    "rate": 0.9189640768588136,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_b91kx",
+    "expr": "(特尾%尾(特码))+3",
+    "dim": "sum",
+    "rate": 0.9188326493388053,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_3337o",
+    "expr": "(((C平3*平2)%(平3-abs(特头)))+((波(C平2)+头(平5))*(波(平3)+abs(C特合))))+0",
+    "dim": "zodiac",
+    "rate": 0.9186440677966101,
+    "recent": 0.9666666666666667,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_cyhjh",
+    "expr": "((段(平3)*特码)-(合(特尾)+平2))+2",
+    "dim": "sum",
+    "rate": 0.9186143572621035,
+    "recent": 0.9333333333333333,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_sk281",
+    "expr": "(尾(平4)+平3)+0",
+    "dim": "zodiac",
+    "rate": 0.9186143572621035,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_hblir",
+    "expr": "(平4*平5)+9",
+    "dim": "sum",
+    "rate": 0.9186143572621035,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_66ntk",
+    "expr": "(波(平4)+特合)+4",
+    "dim": "zodiac",
+    "rate": 0.9186143572621035,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_vufxd",
+    "expr": "((平5*abs(特头))-(波(平4)*B平3))+8",
+    "dim": "zodiac",
+    "rate": 0.918580375782881,
+    "recent": 0.9,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_9lkv4",
+    "expr": "(((肖(平1)-合(特合))+(尾(特合)-尾(B平4)))-((平1-平6)-(段(B平4)%段(特码))))+0",
+    "dim": "zodiac",
+    "rate": 0.918580375782881,
+    "recent": 0.9,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_dlo72",
+    "expr": "((头(特头)%特码)*(B平1*B平3))+3",
+    "dim": "zodiac",
+    "rate": 0.918580375782881,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_x8mjh",
+    "expr": "(平5-C特码)+4",
+    "dim": "zodiac",
+    "rate": 0.918546365914787,
+    "recent": 0.9,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_2dy4p",
+    "expr": "(((平2%特合)%(合(平2)+特尾))-((C平6*特尾)*(C平6*头(平4))))+5",
+    "dim": "sum",
+    "rate": 0.918546365914787,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_xah16",
+    "expr": "(((特合-特头)%(平5%C平4))%((B平5*段(特码))*(头(B平1)-平5)))+6",
+    "dim": "zodiac",
+    "rate": 0.9183673469387755,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_b3qs3",
+    "expr": "(((特合-合(特码))%(abs(特尾)*C平6))+((平6-C平1)*(特合*头(特头))))+5",
+    "dim": "zodiac",
+    "rate": 0.9183021451392058,
+    "recent": 0.9,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_3nbxx",
+    "expr": "(平5%平1)+7",
+    "dim": "sum",
+    "rate": 0.9181969949916527,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_4yoqw",
+    "expr": "(特尾+合(平6))+3",
+    "dim": "zodiac",
+    "rate": 0.9181969949916527,
+    "recent": 0.9666666666666667,
+    "maxLoss": 4,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_9hzp0",
+    "expr": "((B特合%平4)+(B平3+特码))+2",
+    "dim": "zodiac",
+    "rate": 0.9181628392484342,
+    "recent": 0.8333333333333334,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_mzp1f",
+    "expr": "((肖(B平3)*肖(平5))+(B平2%特合))+9",
+    "dim": "zodiac",
+    "rate": 0.9181628392484342,
+    "recent": 1,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_1i61e",
+    "expr": "(头(特头)*C平1)+0",
+    "dim": "zodiac",
+    "rate": 0.9181286549707602,
+    "recent": 0.9333333333333333,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_ort9r",
+    "expr": "((B特合-B平1)+(特合-波(C平2)))+7",
+    "dim": "zodiac",
+    "rate": 0.9181286549707602,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_o4k81",
+    "expr": "((平4-平1)%(C平4-尾(特合)))+1",
+    "dim": "sum",
+    "rate": 0.9180467091295117,
+    "recent": 0.9,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_d5cju",
+    "expr": "((特合-abs(特码))+((abs(特合)+C特码)%(平3%C平4)))+3",
+    "dim": "zodiac",
+    "rate": 0.9178145087235996,
+    "recent": 0.9666666666666667,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_0wtql",
+    "expr": "((头(特尾)+头(平4))%((特头%平5)-(合(特合)-B特码)))+6",
+    "dim": "zodiac",
+    "rate": 0.9178023850085179,
+    "recent": 1,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_xrqod",
+    "expr": "(平3+特合)+2",
+    "dim": "zodiac",
+    "rate": 0.917779632721202,
+    "recent": 0.9666666666666667,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_01sb1",
+    "expr": "((段(平5)-特合)-((尾(平1)%合(平6))-(尾(平3)-尾(平2))))+6",
+    "dim": "zodiac",
+    "rate": 0.917779632721202,
+    "recent": 0.9,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_llpt2",
+    "expr": "((平6-平5)*(特头-波(平2)))+8",
+    "dim": "sum",
+    "rate": 0.917779632721202,
+    "recent": 0.9,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_b73no",
+    "expr": "(abs(平6)-abs(特合))+2",
+    "dim": "sum",
+    "rate": 0.917779632721202,
+    "recent": 0.8333333333333334,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_0iiup",
+    "expr": "(段(平1)%B特合)+1",
+    "dim": "zodiac",
+    "rate": 0.9177453027139875,
+    "recent": 0.8333333333333334,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_g6vrh",
+    "expr": "((段(平4)-平6)%(头(平6)+B平1))+1",
+    "dim": "zodiac",
+    "rate": 0.9177453027139875,
+    "recent": 0.8666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_5nlct",
+    "expr": "(((平4-平5)-(abs(B特合)-合(特尾)))%(平3*abs(平1)))+8",
+    "dim": "sum",
+    "rate": 0.9177453027139875,
+    "recent": 0.8666666666666667,
+    "maxLoss": 4,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_2kj8b",
+    "expr": "(平6+C特头)+1",
+    "dim": "sum",
+    "rate": 0.9177109440267335,
+    "recent": 0.9666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_rqm89",
+    "expr": "((平1-平6)*((尾(B特合)%段(平5))+(C特头*特合)))+1",
+    "dim": "sum",
+    "rate": 0.9177109440267335,
+    "recent": 0.9666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_soe1o",
+    "expr": "(((头(平1)%B特合)*(特码*特尾))*((特尾-段(平3))+(特尾+C平1)))+2",
+    "dim": "zodiac",
+    "rate": 0.9177109440267335,
+    "recent": 0.8333333333333334,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_feopw",
+    "expr": "(((平6*平3)%(合(B特合)%平4))%((尾(特尾)+段(B特码))*(波(B平1)+B特尾)))+1",
+    "dim": "zodiac",
+    "rate": 0.9174603174603174,
+    "recent": 0.8666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_im395",
+    "expr": "(((头(特码)+abs(B平5))-(特尾*头(B平3)))%((B平3%C平6)-(C特头*平4)))+8",
+    "dim": "sum",
+    "rate": 0.9174193548387096,
+    "recent": 0.9,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_k7pwo",
+    "expr": "((头(平5)%特码)*((合(特合)%C特尾)-(尾(平2)+段(特码))))+4",
+    "dim": "sum",
+    "rate": 0.9173893199452305,
+    "recent": 0.9,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_mipj3",
+    "expr": "(特码%平3)+5",
+    "dim": "sum",
+    "rate": 0.9173622704507512,
+    "recent": 0.9333333333333333,
+    "maxLoss": 4,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_0q0nu",
+    "expr": "((平1-合(B平3))-(平4*平6))+8",
+    "dim": "zodiac",
+    "rate": 0.9173277661795407,
+    "recent": 0.9666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_1tarq",
+    "expr": "(B特头%B平1)+0",
+    "dim": "zodiac",
+    "rate": 0.9173277661795407,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_xsayh",
+    "expr": "((特合+合(特尾))%(平6-特尾))+5",
+    "dim": "sum",
+    "rate": 0.9173027989821882,
+    "recent": 0.9,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_evqbl",
+    "expr": "(((C特头*B平3)*(B特尾+平5))*(平2*肖(平5)))+2",
+    "dim": "zodiac",
+    "rate": 0.9172932330827067,
+    "recent": 0.9,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_bfo43",
+    "expr": "((B特码*abs(特尾))*(平6*C特头))+4",
+    "dim": "zodiac",
+    "rate": 0.9172932330827067,
+    "recent": 0.9666666666666667,
+    "maxLoss": 5,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_hk4um",
+    "expr": "((平4-abs(特码))%(特尾-平1))+7",
+    "dim": "zodiac",
+    "rate": 0.9172297297297297,
+    "recent": 0.9666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_i3v3l",
+    "expr": "(((abs(特码)%合(平3))*(合(平2)%尾(特合)))%((肖(平2)*平5)+(平4+B平6)))+6",
+    "dim": "zodiac",
+    "rate": 0.917162471395881,
+    "recent": 0.8333333333333334,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_ya3ca",
+    "expr": "((平2-特头)-(波(平4)-abs(平6)))+0",
+    "dim": "zodiac",
+    "rate": 0.9169449081803005,
+    "recent": 0.9333333333333333,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_r0bv6",
+    "expr": "(肖(平3)+特尾)+8",
+    "dim": "tail",
+    "rate": 0.9169449081803005,
+    "recent": 0.9666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_xo98s",
+    "expr": "(平5-头(平3))+1",
+    "dim": "sum",
+    "rate": 0.9169449081803005,
+    "recent": 0.8666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_mckw4",
+    "expr": "(平1%合(B特码))+3",
+    "dim": "zodiac",
+    "rate": 0.9169102296450939,
+    "recent": 0.9,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_vk8rg",
+    "expr": "(((特码+合(B平6))-(平1-平6))-((abs(B平2)-特合)-(特头+尾(特尾))))+5",
+    "dim": "sum",
+    "rate": 0.9169102296450939,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_ili8e",
+    "expr": "(abs(C平2)*合(特合))+5",
+    "dim": "sum",
+    "rate": 0.9168755221386801,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_s9t5z",
+    "expr": "(((尾(特合)%平2)*(平5-肖(平2)))-((B平1*C平5)*(合(特头)*B平5)))+7",
+    "dim": "zodiac",
+    "rate": 0.9168755221386801,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_gnx03",
+    "expr": "(尾(B特合)+平5)+6",
+    "dim": "sum",
+    "rate": 0.9164926931106472,
+    "recent": 0.9666666666666667,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_sfp8m",
+    "expr": "((特尾+B平3)*(平6+平5))+8",
+    "dim": "zodiac",
+    "rate": 0.9164926931106472,
+    "recent": 0.9666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_6chs7",
+    "expr": "(((特头+波(B平2))%(平5-特合))+((B特码*平3)+(平5*平2)))+2",
+    "dim": "zodiac",
+    "rate": 0.9163126593033135,
+    "recent": 0.8333333333333334,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_p9355",
+    "expr": "((平1%尾(平5))%((平3-abs(平1))-(abs(平6)-C特头)))+8",
+    "dim": "sum",
+    "rate": 0.9161319890009166,
+    "recent": 0.9666666666666667,
+    "maxLoss": 4,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_l4ui8",
+    "expr": "(合(特合)+特尾)+6",
+    "dim": "sum",
+    "rate": 0.916110183639399,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_f3gf2",
+    "expr": "(平3*特头)+4",
+    "dim": "zodiac",
+    "rate": 0.916110183639399,
+    "recent": 0.9333333333333333,
+    "maxLoss": 4,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_ejifo",
+    "expr": "(((平1+平5)+(尾(B特头)-abs(特合)))%((肖(平2)+特头)+(特头*特码)))+6",
+    "dim": "zodiac",
+    "rate": 0.9160751565762004,
+    "recent": 0.9666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_e1yuu",
+    "expr": "((C特合-尾(特头))*(特合+特码))+5",
+    "dim": "zodiac",
+    "rate": 0.9160401002506265,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_8z7bi",
+    "expr": "((abs(平5)*C特码)-(头(平4)-C平1))+8",
+    "dim": "sum",
+    "rate": 0.9160401002506265,
+    "recent": 0.8666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_3xzdv",
+    "expr": "(((平4*平1)*(特合%C平4))%((特头-肖(特码))*(平4*特合)))+1",
+    "dim": "zodiac",
+    "rate": 0.9159407665505227,
+    "recent": 0.9,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_98co0",
+    "expr": "((平6%平5)-(特尾-特头))+7",
+    "dim": "zodiac",
+    "rate": 0.9156928213689483,
+    "recent": 0.7666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_hd7tj",
+    "expr": "(C平1%平4)+7",
+    "dim": "sum",
+    "rate": 0.9156223893065998,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_7mqqc",
+    "expr": "(平1%特合)+1",
+    "dim": "zodiac",
+    "rate": 0.9152754590984975,
+    "recent": 0.8666666666666667,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_3en2z",
+    "expr": "(平4+平2)+8",
+    "dim": "zodiac",
+    "rate": 0.9152754590984975,
+    "recent": 0.8333333333333334,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_2zxxy",
+    "expr": "((肖(平2)*平1)*((段(特码)-平5)-(平5%abs(平4))))+1",
+    "dim": "sum",
+    "rate": 0.9152754590984975,
+    "recent": 0.8666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_p5nwv",
+    "expr": "((平6-合(平2))*((合(平3)%平1)*(头(B特尾)*段(B平1))))+2",
+    "dim": "zodiac",
+    "rate": 0.9152400835073069,
+    "recent": 0.9,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_yqvn4",
+    "expr": "((特头+特码)%(合(平6)*B平4))+2",
+    "dim": "sum",
+    "rate": 0.9152400835073069,
+    "recent": 0.9,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_criui",
+    "expr": "((平5%平3)-(平3+B特头))+9",
+    "dim": "zodiac",
+    "rate": 0.9152400835073069,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_tp5sg",
+    "expr": "((C平4*abs(平6))*(尾(B平4)*平5))+4",
+    "dim": "sum",
+    "rate": 0.9152046783625731,
+    "recent": 0.9,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_iisme",
+    "expr": "((段(平5)-C特码)*(尾(平5)*头(特尾)))+0",
+    "dim": "tail",
+    "rate": 0.9152046783625731,
+    "recent": 0.9666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_iqznz",
+    "expr": "(((平3+尾(特合))*(波(B平5)+C平1))*(段(平6)%平5))+5",
+    "dim": "zodiac",
+    "rate": 0.9152046783625731,
+    "recent": 0.8,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_89blw",
+    "expr": "(((合(特合)-肖(平4))+(平2-平4))+((平6*平3)+(平5*特合)))+3",
+    "dim": "zodiac",
+    "rate": 0.9148580968280468,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nc_4efgo",
+    "expr": "((平4%abs(平5))*(波(平2)%平5))+0",
+    "dim": "tail",
+    "rate": 0.9148580968280468,
+    "recent": 0.9666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217624
+  },
+  {
+    "id": "lab_mxkmb1nd_cgx2z",
+    "expr": "(段(平3)%肖(平2))+5",
+    "dim": "zodiac",
+    "rate": 0.9148580968280468,
+    "recent": 0.8666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_r7tej",
+    "expr": "((头(平5)-平2)%(B特码-C平5))+7",
+    "dim": "sum",
+    "rate": 0.9148573861217539,
+    "recent": 0.8666666666666667,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_fkj8p",
+    "expr": "(((特合+特码)+(波(平2)%平5))+((平2-特头)+(肖(B平5)%肖(平4))))+3",
+    "dim": "zodiac",
+    "rate": 0.9148225469728601,
+    "recent": 0.9,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_aot9i",
+    "expr": "((合(B平2)+合(特尾))*(肖(B平4)*段(特码)))+9",
+    "dim": "zodiac",
+    "rate": 0.9148225469728601,
+    "recent": 0.9333333333333333,
+    "maxLoss": 5,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_3xi89",
+    "expr": "((平6+合(特尾))*((尾(特合)-肖(C平1))-(特合%平6)))+4",
+    "dim": "sum",
+    "rate": 0.9147869674185464,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_qzmcv",
+    "expr": "((abs(平1)*abs(特合))+(波(C平6)-特码))+1",
+    "dim": "sum",
+    "rate": 0.9147869674185464,
+    "recent": 0.8666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_9ud94",
+    "expr": "((特头+平1)*(平3-肖(C平6)))+5",
+    "dim": "zodiac",
+    "rate": 0.9147869674185464,
+    "recent": 0.9666666666666667,
+    "maxLoss": 6,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_wwuv0",
+    "expr": "((合(平2)%abs(平4))-((特头-平2)%(肖(平3)-平6)))+3",
+    "dim": "sum",
+    "rate": 0.9146393512590696,
+    "recent": 0.9333333333333333,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_3nh1f",
+    "expr": "(((段(平5)%平1)+(平6*平3))*((尾(特头)-段(平1))%(abs(特尾)+尾(B特合))))+5",
+    "dim": "sum",
+    "rate": 0.914598233066891,
+    "recent": 0.8,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_h68eb",
+    "expr": "(波(平1)*特合)+6",
+    "dim": "zodiac",
+    "rate": 0.914440734557596,
+    "recent": 0.7666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_6jm00",
+    "expr": "((平2+平1)-(段(平1)-特合))+7",
+    "dim": "zodiac",
+    "rate": 0.914440734557596,
+    "recent": 0.9,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_1tali",
+    "expr": "((特码+平4)-(平4+段(特码)))+8",
+    "dim": "sum",
+    "rate": 0.914440734557596,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_er2yt",
+    "expr": "(((abs(特尾)*波(平1))+(B平1+平4))*((平5*特尾)+(特头+尾(特码))))+9",
+    "dim": "zodiac",
+    "rate": 0.9144050104384134,
+    "recent": 0.9666666666666667,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_05vpk",
+    "expr": "(((平4-C特尾)*(特头-平4))*((特合+平3)-(C平6+C平2)))+1",
+    "dim": "zodiac",
+    "rate": 0.9143692564745196,
+    "recent": 0.7666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_yr59p",
+    "expr": "(((合(特尾)+特码)*(尾(C特尾)*平3))*(平5%C特尾))+8",
+    "dim": "sum",
+    "rate": 0.9141944317663168,
+    "recent": 0.9333333333333333,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_tz5um",
+    "expr": "((平1%平2)*(特合+平4))+8",
+    "dim": "sum",
+    "rate": 0.9140233722871453,
+    "recent": 0.9666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_hytol",
+    "expr": "(特合+平6)+5",
+    "dim": "zodiac",
+    "rate": 0.9140233722871453,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_pmspf",
+    "expr": "((abs(B平2)-头(特码))-(特码%平5))+8",
+    "dim": "zodiac",
+    "rate": 0.9139874739039666,
+    "recent": 0.9666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_kttfs",
+    "expr": "((平3-平4)*(C特码*特尾))+9",
+    "dim": "sum",
+    "rate": 0.9139515455304928,
+    "recent": 0.9333333333333333,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_kfpn4",
+    "expr": "(((abs(平2)-特合)-(尾(特码)*合(特尾)))%((abs(B平5)-肖(平3))-(平1-特尾)))+7",
+    "dim": "zodiac",
+    "rate": 0.9138959931798807,
+    "recent": 0.8666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_r5qfg",
+    "expr": "(((肖(C特码)+平6)+(平4+B特尾))%((平6-尾(特尾))%(abs(B平4)+C平5)))+9",
+    "dim": "zodiac",
+    "rate": 0.9137709137709138,
+    "recent": 0.9666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_ll77a",
+    "expr": "((abs(C平3)+特头)-((abs(特码)*尾(特尾))+(尾(B平3)%B特尾)))+3",
+    "dim": "tail",
+    "rate": 0.9137380191693291,
+    "recent": 0.9666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_8mm6o",
+    "expr": "((平4-肖(平5))*(平5-合(平2)))+3",
+    "dim": "zodiac",
+    "rate": 0.9136060100166945,
+    "recent": 0.9333333333333333,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_xr2il",
+    "expr": "((尾(平5)*abs(平6))%(平5-平3))+9",
+    "dim": "zodiac",
+    "rate": 0.9136060100166945,
+    "recent": 0.8666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_cckg1",
+    "expr": "(B特码-特合)+3",
+    "dim": "zodiac",
+    "rate": 0.9135699373695199,
+    "recent": 0.9666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_xq7kp",
+    "expr": "((平1*abs(C平6))+((特码-abs(特头))+(平2+平3)))+3",
+    "dim": "sum",
+    "rate": 0.9135338345864662,
+    "recent": 0.8666666666666667,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_kxit5",
+    "expr": "(肖(平6)-波(平4))+3",
+    "dim": "sum",
+    "rate": 0.9131886477462438,
+    "recent": 0.9666666666666667,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_dra2f",
+    "expr": "(abs(特合)-合(平3))+0",
+    "dim": "zodiac",
+    "rate": 0.9131886477462438,
+    "recent": 0.9,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_aoa8q",
+    "expr": "(((尾(特尾)-平1)+(平3+abs(B特合)))*((头(特码)+abs(平2))+(尾(平6)*平3)))+8",
+    "dim": "zodiac",
+    "rate": 0.9131524008350731,
+    "recent": 0.9333333333333333,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_2uyad",
+    "expr": "(((平6+平1)-(波(平4)-平1))-((平6+肖(B平3))%(特头+abs(平5))))+6",
+    "dim": "zodiac",
+    "rate": 0.9131524008350731,
+    "recent": 0.9666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_v2g8d",
+    "expr": "(((波(平4)*特合)-(头(平6)-abs(特头)))+((合(特尾)%平6)-(B特合%平3)))+2",
+    "dim": "zodiac",
+    "rate": 0.9131524008350731,
+    "recent": 0.9,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_4jxgp",
+    "expr": "((段(特码)%B平4)+(特头%平1))+5",
+    "dim": "sum",
+    "rate": 0.9131524008350731,
+    "recent": 0.8666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_qwuf6",
+    "expr": "(abs(C平5)*C特码)+0",
+    "dim": "sum",
+    "rate": 0.9131161236424394,
+    "recent": 0.9333333333333333,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_5jok7",
+    "expr": "((合(特尾)*平2)+(平5+肖(平4)))+5",
+    "dim": "tail",
+    "rate": 0.912771285475793,
+    "recent": 0.9666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_b61rr",
+    "expr": "((头(特尾)+B平1)-((特尾*尾(平4))*(尾(特尾)+B平4)))+3",
+    "dim": "zodiac",
+    "rate": 0.9127348643006263,
+    "recent": 0.8666666666666667,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_0j4ni",
+    "expr": "((abs(C特头)*B平5)+(abs(B特头)-abs(平1)))+6",
+    "dim": "zodiac",
+    "rate": 0.9126984126984127,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_8obmz",
+    "expr": "(((平5+abs(特尾))%(C特尾*特合))+((段(平3)*合(B平2))*(C平6%肖(C平4))))+9",
+    "dim": "zodiac",
+    "rate": 0.9123687813783661,
+    "recent": 0.8333333333333334,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_150ua",
+    "expr": "((波(平3)+平5)+(平2%合(特合)))+7",
+    "dim": "zodiac",
+    "rate": 0.9123539232053423,
+    "recent": 0.9,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_g0449",
+    "expr": "((尾(平5)*特码)%(B平6+平2))+1",
+    "dim": "zodiac",
+    "rate": 0.9123173277661796,
+    "recent": 0.9666666666666667,
+    "maxLoss": 4,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_y7b5j",
+    "expr": "((头(平5)+平3)-((B平1+尾(特合))%(尾(C特码)-头(特头))))+4",
+    "dim": "sum",
+    "rate": 0.9119123687813784,
+    "recent": 0.9,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_wn89v",
+    "expr": "((尾(C特头)-段(B平1))-(平4*平6))+6",
+    "dim": "zodiac",
+    "rate": 0.9118629908103593,
+    "recent": 0.9666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_j0tm8",
+    "expr": "((特尾-特头)*(abs(平1)+abs(平4)))+6",
+    "dim": "zodiac",
+    "rate": 0.9115191986644408,
+    "recent": 0.8333333333333334,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_jaxed",
+    "expr": "(平6-平2)+5",
+    "dim": "zodiac",
+    "rate": 0.9115191986644408,
+    "recent": 0.9,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_ylzt2",
+    "expr": "(C特码%B特合)+4",
+    "dim": "sum",
+    "rate": 0.9114452798663325,
+    "recent": 1,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_alebh",
+    "expr": "(((特码+合(C平1))-(平1-特尾))*(平3*平4))+0",
+    "dim": "tail",
+    "rate": 0.9114452798663325,
+    "recent": 0.9,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_inmk4",
+    "expr": "(平3%平2)+9",
+    "dim": "zodiac",
+    "rate": 0.91110183639399,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_c4eqp",
+    "expr": "(合(B平4)-平6)+3",
+    "dim": "tail",
+    "rate": 0.9110647181628393,
+    "recent": 0.8333333333333334,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_qjdgs",
+    "expr": "(((abs(特合)%B平4)-(C特尾*合(特头)))-(平6*abs(B特码)))+1",
+    "dim": "zodiac",
+    "rate": 0.9110275689223057,
+    "recent": 0.9666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_fpwnp",
+    "expr": "(((头(特合)*C平2)+(段(平5)%段(C平3)))*(B平2+特合))+8",
+    "dim": "tail",
+    "rate": 0.9110275689223057,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_3i8ov",
+    "expr": "(((C平5*波(B平4))-(C平4+特头))+((段(特码)*B平1)*(平5+平3)))+4",
+    "dim": "zodiac",
+    "rate": 0.910609857978279,
+    "recent": 0.9333333333333333,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_5ib67",
+    "expr": "((C特码-平3)+(段(平4)*特合))+2",
+    "dim": "sum",
+    "rate": 0.910609857978279,
+    "recent": 0.8333333333333334,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_s82hd",
+    "expr": "(头(特头)*段(C平2))+2",
+    "dim": "tail",
+    "rate": 0.910609857978279,
+    "recent": 0.8666666666666667,
+    "maxLoss": 4,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_87n6a",
+    "expr": "(合(平2)*头(平5))+1",
+    "dim": "zodiac",
+    "rate": 0.9102671118530885,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_76obg",
+    "expr": "((尾(特尾)*C平6)+(C平3+尾(特码)))+7",
+    "dim": "tail",
+    "rate": 0.9101921470342523,
+    "recent": 0.9333333333333333,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_qyvg1",
+    "expr": "((平5*abs(C特头))+(特合+平4))+5",
+    "dim": "zodiac",
+    "rate": 0.9101921470342523,
+    "recent": 0.8666666666666667,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_93yxc",
+    "expr": "((平5*C平1)+(合(B特码)-C平1))+0",
+    "dim": "sum",
+    "rate": 0.9101921470342523,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_0oqbl",
+    "expr": "(段(平4)%平5)+2",
+    "dim": "sum",
+    "rate": 0.9098497495826378,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_zz8om",
+    "expr": "(((特头-肖(平4))-(头(平5)-C平3))%((abs(特合)-合(平4))-(特合*特码)))+1",
+    "dim": "zodiac",
+    "rate": 0.9097744360902256,
+    "recent": 0.9333333333333333,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_qi63z",
+    "expr": "(((合(平3)*头(特合))*(特尾-波(平3)))-((尾(C特码)-段(平5))-(波(特码)+平2)))+5",
+    "dim": "zodiac",
+    "rate": 0.9097744360902256,
+    "recent": 0.9333333333333333,
+    "maxLoss": 4,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_m5ebk",
+    "expr": "((波(特码)*头(平6))+(头(平1)+肖(平2)))+5",
+    "dim": "tail",
+    "rate": 0.909432387312187,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_cm6rw",
+    "expr": "((合(特头)-合(平6))*(特码*平1))+0",
+    "dim": "tail",
+    "rate": 0.909432387312187,
+    "recent": 0.9666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_omfjy",
+    "expr": "((平3+平5)-((平3+头(B平2))+(合(特头)-C平1)))+2",
+    "dim": "tail",
+    "rate": 0.9093567251461988,
+    "recent": 0.9666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_ekygo",
+    "expr": "(平5+肖(平3))+6",
+    "dim": "zodiac",
+    "rate": 0.9090150250417363,
+    "recent": 0.9,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_d22ha",
+    "expr": "((B平2%尾(特合))*(特尾+平2))+9",
+    "dim": "sum",
+    "rate": 0.9089244851258581,
+    "recent": 0.9,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_7o8n9",
+    "expr": "((平5-特码)-(波(平2)-肖(特码)))+8",
+    "dim": "zodiac",
+    "rate": 0.9085976627712855,
+    "recent": 0.8666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_mekfz",
+    "expr": "(((平1*B特码)*(B特合%平4))%(段(平5)+波(平3)))+7",
+    "dim": "tail",
+    "rate": 0.9085594989561586,
+    "recent": 0.8333333333333334,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_rxn0x",
+    "expr": "((平4*C特尾)+((特码-特合)%(平4*abs(平1))))+7",
+    "dim": "zodiac",
+    "rate": 0.9085213032581454,
+    "recent": 1,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_h4dl4",
+    "expr": "((特合+C平1)*(abs(平2)+波(平4)))+1",
+    "dim": "zodiac",
+    "rate": 0.9085213032581454,
+    "recent": 1,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_uhsb2",
+    "expr": "((波(B平5)-特合)-((平4%段(C平5))+(特头+平6)))+4",
+    "dim": "zodiac",
+    "rate": 0.9085213032581454,
+    "recent": 0.9333333333333333,
+    "maxLoss": 4,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_avu9p",
+    "expr": "((尾(B特尾)*平2)%(肖(平1)-特头))+5",
+    "dim": "tail",
+    "rate": 0.9082446808510638,
+    "recent": 0.9666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_pzaqi",
+    "expr": "((平5%特码)+(平5*abs(特尾)))+8",
+    "dim": "tail",
+    "rate": 0.9081803005008348,
+    "recent": 0.9333333333333333,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_69jgr",
+    "expr": "(肖(平5)%特合)+1",
+    "dim": "zodiac",
+    "rate": 0.9081803005008348,
+    "recent": 0.8666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_9opmk",
+    "expr": "(abs(平6)*头(平3))+2",
+    "dim": "tail",
+    "rate": 0.9081803005008348,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_mwk1r",
+    "expr": "((平3-合(平1))%(尾(特尾)+平1))+6",
+    "dim": "tail",
+    "rate": 0.9081803005008348,
+    "recent": 0.9666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_5ovri",
+    "expr": "(((平5%B平2)*(特尾-C平4))+((平3*头(C平4))+(平3*特尾)))+0",
+    "dim": "zodiac",
+    "rate": 0.9081035923141186,
+    "recent": 1,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_dp3eb",
+    "expr": "((段(C特码)+B平5)*(特尾*合(平1)))+0",
+    "dim": "tail",
+    "rate": 0.9081035923141186,
+    "recent": 0.8,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_9ng6s",
+    "expr": "(尾(平5)-头(平1))+3",
+    "dim": "tail",
+    "rate": 0.907762938230384,
+    "recent": 0.8666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_lms8e",
+    "expr": "((平3+特头)*((平6+平3)%(段(特码)+段(C平1))))+9",
+    "dim": "zodiac",
+    "rate": 0.9076858813700919,
+    "recent": 0.9333333333333333,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_y4xy4",
+    "expr": "((特尾*头(平2))*((B平5%平4)-(B特码*头(特合))))+8",
+    "dim": "sum",
+    "rate": 0.9073068893528183,
+    "recent": 0.8666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_jdp0x",
+    "expr": "(C平1%段(特码))+7",
+    "dim": "zodiac",
+    "rate": 0.9072681704260651,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_ri0l6",
+    "expr": "(尾(特头)-平5)+4",
+    "dim": "tail",
+    "rate": 0.9069282136894825,
+    "recent": 0.9666666666666667,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_qaodh",
+    "expr": "(平4*合(特合))+0",
+    "dim": "tail",
+    "rate": 0.9069282136894825,
+    "recent": 0.9,
+    "maxLoss": 4,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_skmd9",
+    "expr": "(B平2%平3)+1",
+    "dim": "zodiac",
+    "rate": 0.9068893528183716,
+    "recent": 0.8666666666666667,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_jkxwc",
+    "expr": "((C平3%特尾)%(合(特码)*特合))+0",
+    "dim": "tail",
+    "rate": 0.9064354176175262,
+    "recent": 0.9333333333333333,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_74dvn",
+    "expr": "((平1%特尾)%(平6*C平3))+3",
+    "dim": "sum",
+    "rate": 0.9064354176175262,
+    "recent": 0.9,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_457vs",
+    "expr": "((C平3+平1)-(C平4*平2))+7",
+    "dim": "tail",
+    "rate": 0.9064327485380117,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_amoux",
+    "expr": "(B平2%C平3)+7",
+    "dim": "zodiac",
+    "rate": 0.9064327485380117,
+    "recent": 0.8,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_m0jg6",
+    "expr": "((肖(平4)+尾(特码))*(特码+平6))+4",
+    "dim": "tail",
+    "rate": 0.906093489148581,
+    "recent": 0.9666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_2ao0z",
+    "expr": "(波(平3)-平2)+8",
+    "dim": "tail",
+    "rate": 0.906093489148581,
+    "recent": 0.9666666666666667,
+    "maxLoss": 4,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_1dn69",
+    "expr": "(平4+abs(B特合))+2",
+    "dim": "tail",
+    "rate": 0.906054279749478,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_9xp8q",
+    "expr": "((特码-C平3)*(特合-平5))+7",
+    "dim": "tail",
+    "rate": 0.9060150375939849,
+    "recent": 0.8333333333333334,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_qfihg",
+    "expr": "((头(特头)+平5)*(头(C特合)%肖(C平3)))+5",
+    "dim": "sum",
+    "rate": 0.9060150375939849,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_38oej",
+    "expr": "(B平4+C平6)+1",
+    "dim": "tail",
+    "rate": 0.9060150375939849,
+    "recent": 0.9333333333333333,
+    "maxLoss": 4,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_d02au",
+    "expr": "(合(B特尾)*平6)+2",
+    "dim": "tail",
+    "rate": 0.9056367432150313,
+    "recent": 0.9666666666666667,
+    "maxLoss": 4,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_af99j",
+    "expr": "(((头(平5)*B平3)*(平2+平5))*((肖(平3)*平1)-(B特头%C平2)))+5",
+    "dim": "tail",
+    "rate": 0.9055973266499582,
+    "recent": 0.9333333333333333,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_hmjlr",
+    "expr": "(((段(特码)*头(平4))*(特头+abs(平4)))*((尾(C平4)%平5)-(平1-平3)))+2",
+    "dim": "tail",
+    "rate": 0.9055973266499582,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_6ny0r",
+    "expr": "(((平2-特码)%(特码+头(特尾)))-((C平4*C特头)+(平4*特头)))+4",
+    "dim": "tail",
+    "rate": 0.9055973266499582,
+    "recent": 0.9,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_r75nc",
+    "expr": "((abs(特码)*平3)%(肖(平2)*合(C特合)))+6",
+    "dim": "tail",
+    "rate": 0.9055973266499582,
+    "recent": 0.8666666666666667,
+    "maxLoss": 4,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_wg6f3",
+    "expr": "((特头*合(特码))-(平6*平3))+4",
+    "dim": "zodiac",
+    "rate": 0.9052587646076795,
+    "recent": 0.8333333333333334,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_grkx8",
+    "expr": "((特合+合(特尾))%(平4+abs(平1)))+5",
+    "dim": "zodiac",
+    "rate": 0.9052587646076795,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_0lvis",
+    "expr": "((尾(特尾)-abs(平6))*(abs(特合)-尾(特头)))+0",
+    "dim": "tail",
+    "rate": 0.9052587646076795,
+    "recent": 0.7333333333333333,
+    "maxLoss": 4,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_rep90",
+    "expr": "((头(平5)*段(平1))+(平5-B特合))+8",
+    "dim": "tail",
+    "rate": 0.9052192066805845,
+    "recent": 0.9,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_rloqs",
+    "expr": "((波(平5)+平1)-(平5-合(C特码)))+3",
+    "dim": "tail",
+    "rate": 0.9051796157059315,
+    "recent": 0.9,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_ydzho",
+    "expr": "((特尾%平2)*(平3%C平2))+2",
+    "dim": "tail",
+    "rate": 0.9051796157059315,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_n7m3z",
+    "expr": "(((特头%abs(平4))*(B平5%合(平4)))*((尾(特尾)-平5)+(平5%abs(平1))))+7",
+    "dim": "sum",
+    "rate": 0.9048016701461378,
+    "recent": 0.9,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_k5geb",
+    "expr": "((尾(特码)-尾(特头))*(波(平3)*B特合))+5",
+    "dim": "tail",
+    "rate": 0.9048016701461378,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_m1ta2",
+    "expr": "((abs(特头)%C平6)*(尾(C特合)+头(平2)))+9",
+    "dim": "tail",
+    "rate": 0.9047619047619048,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_h42jf",
+    "expr": "((段(C平3)%平1)%(特头-abs(C平5)))+1",
+    "dim": "sum",
+    "rate": 0.9046610169491526,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_8iohu",
+    "expr": "((abs(B平3)+合(特合))%(特尾-C特头))+6",
+    "dim": "tail",
+    "rate": 0.904455672944419,
+    "recent": 0.9666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_c9vht",
+    "expr": "(平1%平5)+4",
+    "dim": "zodiac",
+    "rate": 0.904424040066778,
+    "recent": 0.8666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_pzntx",
+    "expr": "((平5+特合)-(abs(平5)+波(平6)))+1",
+    "dim": "tail",
+    "rate": 0.904424040066778,
+    "recent": 0.9666666666666667,
+    "maxLoss": 4,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_0vr0a",
+    "expr": "(((abs(特尾)+尾(平5))-(B特头*平5))*((C平6+尾(平2))*(尾(C平6)%abs(平4))))+9",
+    "dim": "tail",
+    "rate": 0.904344193817878,
+    "recent": 0.8666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_3isw0",
+    "expr": "(平3+平2)+4",
+    "dim": "tail",
+    "rate": 0.9040066777963273,
+    "recent": 0.9,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_wy1lx",
+    "expr": "((头(平4)+特头)-(平4*abs(平1)))+0",
+    "dim": "tail",
+    "rate": 0.9040066777963273,
+    "recent": 0.9333333333333333,
+    "maxLoss": 4,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_2f8ak",
+    "expr": "(B特头%平3)+3",
+    "dim": "sum",
+    "rate": 0.9039665970772442,
+    "recent": 1,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_r6dx4",
+    "expr": "((特合*特头)%(abs(平3)*肖(C平6)))+4",
+    "dim": "sum",
+    "rate": 0.9039264828738512,
+    "recent": 0.8666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_bqwqe",
+    "expr": "(平3%C特码)+7",
+    "dim": "tail",
+    "rate": 0.9039264828738512,
+    "recent": 0.9,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_fxcin",
+    "expr": "(波(平2)%特尾)+6",
+    "dim": "tail",
+    "rate": 0.9037847697218422,
+    "recent": 0.9,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_t4an7",
+    "expr": "(特合-尾(特头))+9",
+    "dim": "tail",
+    "rate": 0.9035893155258765,
+    "recent": 1,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_nf0pd",
+    "expr": "(平1-合(特合))+2",
+    "dim": "tail",
+    "rate": 0.9035893155258765,
+    "recent": 0.9666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_adio9",
+    "expr": "((合(特尾)*abs(C特头))%(波(C平3)+平6))+1",
+    "dim": "tail",
+    "rate": 0.9035087719298246,
+    "recent": 0.8333333333333334,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_6c5i4",
+    "expr": "(尾(C平4)-abs(B平3))+9",
+    "dim": "tail",
+    "rate": 0.9035087719298246,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_ge8xh",
+    "expr": "((平4*特码)-(特尾+合(特码)))+0",
+    "dim": "zodiac",
+    "rate": 0.9031719532554258,
+    "recent": 0.8,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_5xfx5",
+    "expr": "(特码-平3)+6",
+    "dim": "tail",
+    "rate": 0.9031719532554258,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_3q8vn",
+    "expr": "(((特尾+B平6)-(波(平1)-C特尾))-(平6-头(B特尾)))+1",
+    "dim": "tail",
+    "rate": 0.9030910609857978,
+    "recent": 0.9666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_cjrjq",
+    "expr": "((肖(平4)%平3)+(平3%特尾))+7",
+    "dim": "tail",
+    "rate": 0.9028727770177839,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_jd5lk",
+    "expr": "((段(平3)-尾(平5))-(头(平6)%特合))+9",
+    "dim": "tail",
+    "rate": 0.9027545909849749,
+    "recent": 0.9,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_7drcb",
+    "expr": "(特尾+abs(平4))+8",
+    "dim": "tail",
+    "rate": 0.9027545909849749,
+    "recent": 0.7666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_kgma6",
+    "expr": "((平2+合(C特码))-(abs(B平3)-合(特合)))+3",
+    "dim": "tail",
+    "rate": 0.9026733500417711,
+    "recent": 0.8666666666666667,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_0bsxt",
+    "expr": "((B平1-特合)+(abs(C特尾)-C平4))+3",
+    "dim": "tail",
+    "rate": 0.9026733500417711,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_9a8ng",
+    "expr": "((平5-abs(特码))%(平4%平6))+6",
+    "dim": "tail",
+    "rate": 0.9025157232704403,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_zgy2n",
+    "expr": "(尾(平1)-肖(平6))+0",
+    "dim": "tail",
+    "rate": 0.9023372287145242,
+    "recent": 0.9666666666666667,
+    "maxLoss": 4,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_7etpz",
+    "expr": "((B特头*特码)%((段(B特码)*合(平1))+(B平5+平4)))+8",
+    "dim": "tail",
+    "rate": 0.9022964509394572,
+    "recent": 0.8333333333333334,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_rg560",
+    "expr": "((特码*abs(特头))%((B平1+abs(特码))-(肖(平2)%特合)))+5",
+    "dim": "tail",
+    "rate": 0.9022964509394572,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_9oc0s",
+    "expr": "(((头(特合)%B平2)*(平2%平6))+(平5-平6))+8",
+    "dim": "tail",
+    "rate": 0.9022964509394572,
+    "recent": 0.9,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_f2e97",
+    "expr": "(B平5-平2)+6",
+    "dim": "tail",
+    "rate": 0.9022964509394572,
+    "recent": 0.9666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_2acyq",
+    "expr": "(abs(平6)%特合)+3",
+    "dim": "tail",
+    "rate": 0.9019198664440734,
+    "recent": 0.8666666666666667,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_gditv",
+    "expr": "(((肖(B平1)*合(平2))+(平6-特码))*((平3%平5)*(特码*头(特尾))))+6",
+    "dim": "sum",
+    "rate": 0.9018789144050104,
+    "recent": 0.9,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_kw6fh",
+    "expr": "(((平5*平1)-(头(特头)+波(平5)))*((平2*头(平3))+(合(平5)+肖(B平3))))+3",
+    "dim": "tail",
+    "rate": 0.9018789144050104,
+    "recent": 0.7666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_ys6q7",
+    "expr": "(((平2+合(平5))*(abs(平6)*平2))%(肖(B平5)*C平6))+2",
+    "dim": "tail",
+    "rate": 0.9018379281537177,
+    "recent": 0.9666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_8r592",
+    "expr": "((波(特码)+C平4)-(头(平4)-平6))+5",
+    "dim": "tail",
+    "rate": 0.9018379281537177,
+    "recent": 0.9,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_kq42s",
+    "expr": "((合(C特码)*特尾)%(abs(B平4)%平3))+5",
+    "dim": "tail",
+    "rate": 0.9015047879616963,
+    "recent": 0.9,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_80x1a",
+    "expr": "(((平5%段(C平6))-(平6%B平3))+((C平1-特尾)*(特合%C平2)))+0",
+    "dim": "zodiac",
+    "rate": 0.9014202172096909,
+    "recent": 1,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_kn9go",
+    "expr": "(((平6*特码)%(B平2-波(平5)))*((尾(特码)*肖(平3))+(平6%特合)))+1",
+    "dim": "tail",
+    "rate": 0.9012241452089489,
+    "recent": 0.9,
+    "maxLoss": 4,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_ooqla",
+    "expr": "(特合-平2)+6",
+    "dim": "tail",
+    "rate": 0.9010851419031719,
+    "recent": 0.8666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_t6143",
+    "expr": "(尾(平2)+头(B平3))+7",
+    "dim": "tail",
+    "rate": 0.9010438413361169,
+    "recent": 0.9,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_4buuf",
+    "expr": "((头(B特合)*C平1)*(尾(平6)%平5))+7",
+    "dim": "zodiac",
+    "rate": 0.9010025062656641,
+    "recent": 0.8666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_lr650",
+    "expr": "(((特头%B特码)%(C特合*平6))*(abs(平2)%C平6))+1",
+    "dim": "tail",
+    "rate": 0.9010025062656641,
+    "recent": 0.9333333333333333,
+    "maxLoss": 4,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_ow1v8",
+    "expr": "(头(特合)%平3)+6",
+    "dim": "sum",
+    "rate": 0.9006677796327212,
+    "recent": 0.8666666666666667,
+    "maxLoss": 2,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_6nuid",
+    "expr": "((特合*肖(平4))*(abs(平4)*B平1))+8",
+    "dim": "tail",
+    "rate": 0.9006263048016702,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_pb4o8",
+    "expr": "((平5+平6)%(B特合*肖(平6)))+6",
+    "dim": "tail",
+    "rate": 0.9006263048016702,
+    "recent": 0.9666666666666667,
+    "maxLoss": 4,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_ly6a4",
+    "expr": "(((平5+abs(C平3))+(平6*平4))*(abs(平6)*合(平2)))+5",
+    "dim": "tail",
+    "rate": 0.9005847953216374,
+    "recent": 0.9666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_wuso4",
+    "expr": "((尾(平5)%合(平3))*(平1+特码))+4",
+    "dim": "tail",
+    "rate": 0.9002504173622704,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_qkywb",
+    "expr": "((波(平3)-头(特合))+(合(C特合)*平6))+6",
+    "dim": "tail",
+    "rate": 0.9001670843776107,
+    "recent": 0.9333333333333333,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_072sa",
+    "expr": "(((abs(特头)-波(平3))%(段(C平5)*特码))%((abs(特尾)%特码)+(abs(C平1)*abs(特合))))+4",
+    "dim": "tail",
+    "rate": 0.9001670843776107,
+    "recent": 0.8666666666666667,
+    "maxLoss": 3,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_rqd25",
+    "expr": "((平4+尾(平3))*(平4+肖(C平6)))+7",
+    "dim": "tail",
+    "rate": 0.9001670843776107,
+    "recent": 0.8,
+    "maxLoss": 4,
+    "tier": "valuable",
+    "createdAt": 1797092217625
+  },
+  {
+    "id": "lab_mxkmb1nd_glt4k",
+    "expr": "((段(平3)%平4)+(特合-C平3))+3",
+    "dim": "tail",
+    "rate": 0.9001670843776107,
+    "recent": 0.8,
+    "maxLoss": 4,
+    "tier": "valuable",
+    "createdAt": 1797092217625
   }
 ]
