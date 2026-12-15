@@ -230,8 +230,8 @@ def fetch_seed(url):
             })
         except Exception:  # noqa: BLE001
             continue
-    if not out:
-        raise ValueError("云端现值无有效记录")
+    if rows and not out:
+        raise ValueError("云端现值有 %d 条记录但全部无效" % len(rows))
     return out
 
 
@@ -309,12 +309,15 @@ def main():
         seed_url = args.seed + ("&" if "?" in args.seed else "?") + "cb=" + str(int(time.time()))
         log("本地无基线，先拉云端现值：%s" % args.seed)
         seeded, err = with_retry(lambda: fetch_seed(seed_url), "云端现值")
+        if err is not None:
+            log("云端现值拉取失败：%s；已中止本轮写入（禁止空库起步覆盖历史）" % err)
+            return 2
         if seeded:
             for d in seeded:
                 store[d["period"]] = d
             log("云端现值 %d 期，最新 %d" % (len(store), max(store)))
         else:
-            log("云端现值不可用：%s（将以空库起步，只写入本期）" % err)
+            log("云端现值为空（首次初始化，无历史记录），继续写入本期")
 
     newest = None
     used = "none"
