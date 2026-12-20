@@ -1,10 +1,10 @@
 {
  "schema": "promax.draws/1",
- "updated_at": "2026-12-19T21:44:15+08:00",
+ "updated_at": "2026-12-20T21:40:25+08:00",
  "status": "ok",
  "source": "A",
- "latest": 2026353,
- "count": 353,
+ "latest": 2026354,
+ "count": 354,
  "draws": [
   {
    "period": 2026001,
@@ -4946,6 +4946,20 @@
    ],
    "special": 21,
    "recorded_at": "2026-12-19T21:30:00+08:00",
+   "source": "A"
+  },
+  {
+   "period": 2026354,
+   "balls": [
+    6,
+    41,
+    2,
+    49,
+    23,
+    45
+   ],
+   "special": 24,
+   "recorded_at": "2026-12-20T21:30:00+08:00",
    "source": "A"
   }
  ]
